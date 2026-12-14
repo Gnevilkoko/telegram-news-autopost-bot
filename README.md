@@ -22,9 +22,10 @@
 |---|---|
 | Новости Казахстана | `country=KZ&dedup=true` |
 | Экономика Узбекистана | `country=UZ&topic=economy&dedup=true` |
-| Новости Алматы | `country=KZ&region=almaty&dedup=true` |
-| Всё про ИИ на русском | `lang=ru&q=нейросеть OR ИИ&dedup=true` |
+| Новости Татарстана | `country=RU&region=RU-TA&dedup=true` |
+| Всё про ИИ на русском | `lang=ru&topic=tech/ai&dedup=true` |
 | Только важное по СНГ | `country=KZ,UZ,KG,TJ&minImportance=7&dedup=true` |
+| Курс валют, Россия | `country=RU&topic=economy/currency&dedup=true` |
 | Без жёлтой прессы | `country=RU&tabloid=false&dedup=true` |
 
 Все параметры описаны в [документации](https://news.scan-dish.tech/docs): регионы, темы, источники, языки, даты и важность.
