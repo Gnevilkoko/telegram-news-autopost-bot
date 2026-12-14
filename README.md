@@ -47,3 +47,8 @@ python3 bot.py   # повесьте в cron: */15 * * * *
 ---
 
 **English:** a zero-server Telegram news autoposting bot (GitHub Actions + [Gazetka News API](https://news.scan-dish.tech)). It filters by country, region, topic or keyword, merges duplicates and adds AI summaries. MIT license.
+
+## Discord / Slack
+
+Same idea for Discord and Slack: [discord-slack-news-bot](https://github.com/Gnevilkoko/discord-slack-news-bot).
+Hourly headlines site with free RSS and widget: [CIS news today](https://gnevilkoko.github.io/cis-news-today/).
